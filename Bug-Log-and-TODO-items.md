@@ -8,6 +8,5 @@
 
 
 ## TODO
-***
 * Add in 2-way contribution attribution (for Github assignees)
 * Decide which date to unify contributions on (created_at, updated_at, or grimoire_creation_date)
