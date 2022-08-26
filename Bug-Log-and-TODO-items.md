@@ -12,3 +12,4 @@
 * Decide which date to unify contributions on (created_at, updated_at, or grimoire_creation_date)
 * Decide which field to use for uuid on `github_es_out.bulk_upload`
 * Write test to determine no duplicate contributions, and also no missed ones
+* Refactor `metrics_model_combine_indexes_github`
