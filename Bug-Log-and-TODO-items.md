@@ -7,4 +7,6 @@
     * Description of bug: This field is shown in the schema here https://github.com/chaoss/grimoirelab-elk/blob/master/schema/github2_issues.csv but does not exist in one or more of the documents ingested during metric model enrichment. 
 
 
-
+## TODO
+***
+* Add in 2-way contribution attribution (for Github assignees)
