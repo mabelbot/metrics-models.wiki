@@ -1,6 +1,9 @@
 # Welcome to the metrics-models wiki!
 This is the draft metrics model for Conversion Rate. 
 
+## Conversion Rate - Roadmap
+Currently the aim is to 
+
 ## Conversion Rate - Types of Contributions Supported (by platform)
 1. **Github:** Creation of issues, creation of PRs, various actions taken on "Github Issues" (aka either a PR or an Issue), comments on both issues and PRs. Supports some, but not all of https://docs.github.com/en/developers/webhooks-and-events/events
 
