@@ -51,4 +51,4 @@ From meeting August 19, 2022
 
 
 ## Progress Log
-**Week Aug 19 - Aug 26: ** Implemented `github2` support for PR comments, performed testing to make sure Github events are all included in enriched index, fixed UUIDs discrepancy leading to omitted results, wrote documentation, generated figure for Wiki. 
+**Week Aug 19 - Aug 26:** Implemented `github2` support for PR comments, performed testing to make sure Github events are all included in enriched index, fixed UUIDs discrepancy leading to omitted results, wrote documentation, generated figure for Wiki. 
