@@ -12,7 +12,7 @@
 
 * **Bug: Missed PR Comments**
     * Status: Investigating (08/26/2022)
-    * Description of bug: While running the index combine for github2 PR request comments, only some of the discussion is captured for a given PR. For example only these are showing up for 940
+    * Description of bug: While running the index combine for github2 PR request comments, only some of the discussion is captured for a given PR. For example only these are showing up for 940, but there are more. 
     https://github.com/chaoss/augur/pull/940#discussion_r499272394
 https://github.com/chaoss/augur/pull/940#pullrequestreview-501645443
 https://github.com/chaoss/augur/pull/940#discussion_r499272056
