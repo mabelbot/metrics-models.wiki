@@ -7,8 +7,8 @@
     * Description of bug: This field is shown in the schema here https://github.com/chaoss/grimoirelab-elk/blob/master/schema/github2_issues.csv but does not exist in one or more of the documents ingested during metric model enrichment. 
 
 * **Bug: Not all items uploading to Elasticsearch for github2 PR request comments during MM enrichment **
-    * Status: Investigating (08/26/2022)
-    * Description of bug: While running the index combine for github2 PR request comments, there are 1208 hits (for the Augur test set) but there are only 473 making it into the final index. 
+    * Status: Fixed (08/26/2022)
+    * Description of bug: While running the index combine for github2 PR request comments, there are 1208 hits (for the Augur test set) but there are only 473 making it into the final index. As I suspect, this is due to non-unique perceval UUIDs being used - resulting in 1 comment per PR. These comments will have a uuid generated (prefixed by the original perceval ID) before they are added to the final index.
 
 ## TODO
 * Add in 2-way contribution attribution (for Github assignees)
