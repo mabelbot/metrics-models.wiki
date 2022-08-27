@@ -3,11 +3,13 @@ This is the draft metrics model for Conversion Rate.
 
 ## Conversion Rate Sources Breakdown
 1. Github
-    `    'issue_event_types_considered': ['CreatedEvent', 'AddedToProjectEvent', 'ClosedEvent', 'LabeledEvent', 'CrossReferencedEvent',
+
+    `    
+    'issue_event_types_considered': ['CreatedEvent', 'AddedToProjectEvent', 'ClosedEvent', 'LabeledEvent', 'CrossReferencedEvent',
                         'MovedColumnsInProjectEvent', 'RemovedFromProjectEvent', 'UnlabeledEvent']
             
     'pull_request_event_types_considered': ['CreatedPREvent', 'PullRequestReview', 'MergedEvent']
     'issue_comment_event_types_considered': ['UpdatedCommentOnIssueEvent']
     'pull_request_comment_event_types_considered': ['CommentedOnPREvent', 'UpdatedCommentOnPREvent']
-`
+    `
 2. 
