@@ -3,7 +3,7 @@ This is the draft metrics model for Conversion Rate. The issue this resolves is 
 
 ## Conversion Rate - Roadmap
 Currently the aim is to make the workflow smoother for Github, create a visualization, and flesh out the documentation for the config file.
-Next, we will add a few more contribution types, including to distinguish leadership roles, both manually and by trace data. Integration of this metric model (and others) as a part of Chaoss Compass (https://github.com/open-metrics-code) is planned in the near future.
+Next, we will add a few more contribution types, including to distinguish leadership roles, both manually and by trace data (also allowing more developer levels). Integration of this metric model (and others) as a part of Chaoss Compass (https://github.com/open-metrics-code) is planned in the near future.
 
 ## Conversion Rate - Types of Contributions Supported (by platform)
 1. **Github:** Creation of issues, creation of PRs, various actions taken on "Github Issues" (aka either a PR or an Issue), comments on both issues and PRs. Supports some, but not all of https://docs.github.com/en/developers/webhooks-and-events/events. These are the types of events tracked by the metric model currently. Each of these events can be assigned to one or more "developer funnel" levels in the `conf.yaml` file for flexible analysis.
