@@ -1,5 +1,3 @@
-Placeholder
-
 ## 8/19
 * Show effect of a 6 month lag time on the final visualization
 * We already have a name for it, Chaoss Compass https://github.com/open-metrics-code/compass-metrics-model
