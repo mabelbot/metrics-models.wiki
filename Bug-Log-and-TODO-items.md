@@ -13,6 +13,8 @@
 * **Bug: Missed PR Comments**
     * Status: Investigating (08/26/2022)
     * Description of bug: While running the index combine for github2 PR request comments, only some of the discussion is captured for a given PR. For example only these are showing up for 940, but there are more. So there are not really any missed PR request comments, but we need to make sure the other backends were able to retrieve these for total completion.
+
+`
     https://github.com/chaoss/augur/pull/940#discussion_r499272394
 https://github.com/chaoss/augur/pull/940#pullrequestreview-501645443
 https://github.com/chaoss/augur/pull/940#discussion_r499272056
@@ -20,7 +22,7 @@ https://github.com/chaoss/augur/pull/940#pullrequestreview-501645568
 https://github.com/chaoss/augur/pull/940#pullrequestreview-501645269
 https://github.com/chaoss/augur/pull/940#discussion_r499279636
 https://github.com/chaoss/augur/pull/940#pullrequestreview-501651563
-https://github.com/chaoss/augur/pull/940#discussion_r499272241
+https://github.com/chaoss/augur/pull/940#discussion_r499272241`
 
      * This may be due to the fact the initial PR also contains an issue (https://github.com/chaoss/augur/pull/940#issue-713099296) and also "issuecomment" type comments (example: https://github.com/chaoss/augur/pull/940#issuecomment-703302800)
 
