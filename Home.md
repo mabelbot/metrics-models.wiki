@@ -6,7 +6,7 @@ Currently the aim is to make the workflow smoother for Github, create a visualiz
 Next, we will add a few more contribution types, including to distinguish leadership roles, both manually and by trace data.
 
 ## Conversion Rate - Types of Contributions Supported (by platform)
-1. **Github:** Creation of issues, creation of PRs, various actions taken on "Github Issues" (aka either a PR or an Issue), comments on both issues and PRs. Supports some, but not all of https://docs.github.com/en/developers/webhooks-and-events/events. These are the types of events tracked by the metric model currently. Each of these events can be assigned to one or more "developer funnel" levels.
+1. **Github:** Creation of issues, creation of PRs, various actions taken on "Github Issues" (aka either a PR or an Issue), comments on both issues and PRs. Supports some, but not all of https://docs.github.com/en/developers/webhooks-and-events/events. These are the types of events tracked by the metric model currently. Each of these events can be assigned to one or more "developer funnel" levels in the `conf.yaml` file for flexible analysis.
     * 'AddedToProjectEvent'
     * 'ClosedEvent'
     * 'CreatedEvent'
