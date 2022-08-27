@@ -18,4 +18,6 @@ Attendees: Yehui, Mabel
 2. compass-service-scheduler: Used to schedule the different modules existing in the SaaS platform. Schedule how to communicate between backend and frontend. 
 3. compass-web-service: So far we haven't updated the front end because it's still under development. They are still discussing frontend designing. 
 
+Structure: grimoirelab hosted by server. We have a frontend, frontend score will be replaced by gitee index .
+
 All 3 will be contributed to chaoss once the service is launched towards the end of the year. Various companies teams are working on these solutions. Backend is focusing on gitee and they will cover github datasources once Compass is launched. They will support 2 code hosting platforms maybe in the future, gitlab but they are not focusing on that now. 
