@@ -1,5 +1,5 @@
 # Welcome to the metrics-models wiki!
-This is the draft metrics model for Conversion Rate. The issue this resolves is https://github.com/chaoss/community/issues/305
+This is the draft metrics model for Conversion Rate. The issue this resolves is https://github.com/chaoss/community/issues/305. Code references implementations in https://github.com/grimoirelab-gitee/metrics_model. 
 
 ## Conversion Rate - Roadmap
 Currently the aim is to make the workflow smoother for Github, create a visualization, and flesh out the documentation for the config file.
