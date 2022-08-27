@@ -2,7 +2,7 @@
 This is the draft metrics model for Conversion Rate. 
 
 ## Conversion Rate Sources Breakdown
-1. Github
+1. **Github:** Creation of issues, creation of PRs, various actions taken on "Github Issues" (aka either a PR or an Issue), comments on both issues and PRs.  
 
     ```
     'issue_event_types_considered': ['CreatedEvent', 'AddedToProjectEvent', 'ClosedEvent', 'LabeledEvent', 'CrossReferencedEvent',
