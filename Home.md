@@ -7,19 +7,19 @@ Next, we will add a few more contribution types, including to distinguish leader
 
 ## Conversion Rate - Types of Contributions Supported (by platform)
 1. **Github:** Creation of issues, creation of PRs, various actions taken on "Github Issues" (aka either a PR or an Issue), comments on both issues and PRs. Supports some, but not all of https://docs.github.com/en/developers/webhooks-and-events/events. These are the types of events tracked by the metric model currently.
-* 'AddedToProjectEvent'
-* 'ClosedEvent'
-* 'CreatedEvent'
-* 'CreatedPREvent'
-* 'CrossReferencedEvent'
-* 'LabeledEvent'
-* 'MergedEvent'
-* 'MovedColumnsInProjectEvent'
-* 'PullRequestReview'
-* 'RemovedFromProjectEvent'
-* 'UnlabeledEvent'
-* 'UpdatedCommentOnIssueEvent'
-* 'UpdatedCommentOnPREvent'
+    * 'AddedToProjectEvent'
+    * 'ClosedEvent'
+    * 'CreatedEvent'
+    * 'CreatedPREvent'
+    * 'CrossReferencedEvent'
+    * 'LabeledEvent'
+    * 'MergedEvent'
+    * 'MovedColumnsInProjectEvent'
+    * 'PullRequestReview'
+    * 'RemovedFromProjectEvent'
+    * 'UnlabeledEvent'
+    * 'UpdatedCommentOnIssueEvent'
+    * 'UpdatedCommentOnPREvent'
     
 2. **Others coming soon**
 
