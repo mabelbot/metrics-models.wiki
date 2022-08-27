@@ -40,3 +40,11 @@ https://github.com/chaoss/augur/pull/940#discussion_r499272241
 * Refactor `metrics_model_combine_indexes_github`
 * Unify `uuid` in combined index
 * Differentiate editing a comment vs. posting a comment as a contribution? (Only able to distinguish the last edit made, not all of them)
+* Make sure Code Structure is clear to show how you have done
+* Code commit - add each of single features with clear code commit message
+* Find out if GSOC requries final code in what format, check with sean and Venu how to contribute back to chaoss or my own organization
+* Continue writing documentation
+* How to verify the result and check your documentations (testing)
+* Generate figures
+* Except for the CR, you can add 1 or 2 figures to show the count of the people (best way to display count of people at each month)
+
