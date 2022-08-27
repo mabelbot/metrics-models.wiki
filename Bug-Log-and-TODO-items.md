@@ -2,7 +2,7 @@
     * Status: Workaround placed (07/10/2022)
     * Description of bug: Each of the Perceval backends (and enrichement) can produce distinct SortingHat UUIDs for the same person (for example the `github` vs `githubql` backends). This becomes a problem when we have to aggregate contributions - these people cannot be seen as disparate. Currently, the workaround is to combine the user's uuids in their Sorting Hat profile by querying the API using their usernames dynamically.
 
-* **Bug: Users Not Found in SortingHat During Processing of `github2` data**
+* **Bug: Users Not Found in SortingHat During Processing of `github2` data (aka people who only made issuecomment contributions ONLY are not included in Sortinghat) **
     * Status: Investigating (08/25/2022)
     * Description of bug: `github2` contains data from users' comments on Github issues. It seems that when the github2:issues backend is run, there is no entry for users who have ONLY a comment contribution from `github2` in SortingHat. When the metrics model enrichment code runs, it cannot find these users in SortingHat through its api (by term only). Thus, `uuid`s cannot be known for these people, and they cannot be aggregated. Currently, their usernames are standing in for their `uuid`s. This causes the `actor_id` field in the final combined index (the one which is input for the metric model) to contain a mix of SortingHat `uuid`s and usernames now. There is a secondary Bug where some of these people are not showing up in the final index. One of which is `ElizabethN` (90 out of 273 are making it into the final index).
 
