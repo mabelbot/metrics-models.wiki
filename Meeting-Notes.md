@@ -16,4 +16,4 @@
 2. compass-service-scheduler
 3. compass-web-service
 
-All 3 will be contributed to chaoss once the service is launched towards the end of the year. 
+All 3 will be contributed to chaoss once the service is launched towards the end of the year. Various companies teams are working on these solutions. Backend is focusing on gitee and they will cover github datasources once Compass is launched. They will support 2 code hosting platforms maybe in the future, gitlab but they are not focusing on that now. 
