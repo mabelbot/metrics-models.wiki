@@ -22,7 +22,8 @@ https://github.com/chaoss/augur/pull/940#pullrequestreview-501645568
 https://github.com/chaoss/augur/pull/940#pullrequestreview-501645269
 https://github.com/chaoss/augur/pull/940#discussion_r499279636
 https://github.com/chaoss/augur/pull/940#pullrequestreview-501651563
-https://github.com/chaoss/augur/pull/940#discussion_r499272241`
+https://github.com/chaoss/augur/pull/940#discussion_r499272241
+`
 
      * This may be due to the fact the initial PR also contains an issue (https://github.com/chaoss/augur/pull/940#issue-713099296) and also "issuecomment" type comments (example: https://github.com/chaoss/augur/pull/940#issuecomment-703302800)
 
