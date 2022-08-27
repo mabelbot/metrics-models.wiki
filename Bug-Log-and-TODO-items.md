@@ -34,3 +34,5 @@ https://github.com/chaoss/augur/pull/940#discussion_r499272241
 * Decide which field to use for uuid on `github_es_out.bulk_upload`
 * Write test to determine no duplicate contributions, and also no missed ones
 * Refactor `metrics_model_combine_indexes_github`
+* Unify `uuid` in combined index
+* Differentiate editing a comment vs. posting a comment as a contribution? (Only able to distinguish the last edit made, not all of them)
