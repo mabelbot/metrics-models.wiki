@@ -11,7 +11,7 @@
     * Description of bug: While running the index combine for github2 PR request comments, there are 1208 hits (for the Augur test set) but there are only 473 making it into the final index. As I suspect, this is due to non-unique perceval UUIDs being used - resulting in 1 comment per PR. These comments will have a uuid generated with md5 hash (prefixed by the original perceval ID) before they are added to the final index.
 
 * **Bug: Missed PR Comments**
-    * Status: Investigating (08/26/2022)
+    * Status: Resolved (08/26/2022)
     * Description of bug: While running the index combine for github2 PR request comments, only some of the discussion is captured for a given PR. For example only these are showing up for 940, but there are more. So there are not really any missed PR request comments, but we need to make sure the other backends were able to retrieve these for total completion. This may be due to the fact the initial PR also contains an issue (https://github.com/chaoss/augur/pull/940#issue-713099296) and also "issuecomment" type comments (example: https://github.com/chaoss/augur/pull/940#issuecomment-703302800). So the way the metric model counts certain types of contributions is complete, but does NOT proceed in the way that's natural from eyeballing the pull request page on Github. 
 
 
