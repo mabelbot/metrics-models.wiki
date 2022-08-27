@@ -6,4 +6,7 @@
     * Requesting a review
     * Approving changes
     * Mentioning a PR or issue
+    * Changing the base branch
+    * Deleting branches
+
  
