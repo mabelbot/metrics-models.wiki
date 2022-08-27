@@ -13,3 +13,9 @@ This is the draft metrics model for Conversion Rate.
     'pull_request_comment_event_types_considered': ['CommentedOnPREvent', 'UpdatedCommentOnPREvent']
     ```
 2. **Others coming soon**
+
+
+
+## Conversion Rate - Example Calculation Intervals Explained
+<img width="861" alt="Screen Shot 2022-08-26 at 6 11 24 PM" src="https://user-images.githubusercontent.com/70232089/187008479-2e53ae9d-40cf-48b0-b457-e56029154b9d.png">
+
