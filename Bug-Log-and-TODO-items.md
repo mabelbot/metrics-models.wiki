@@ -25,7 +25,7 @@ https://github.com/chaoss/augur/pull/940#pullrequestreview-501651563
 https://github.com/chaoss/augur/pull/940#discussion_r499272241
 ```
 
-     * This may be due to the fact the initial PR also contains an issue (https://github.com/chaoss/augur/pull/940#issue-713099296) and also "issuecomment" type comments (example: https://github.com/chaoss/augur/pull/940#issuecomment-703302800)
+     This may be due to the fact the initial PR also contains an issue (https://github.com/chaoss/augur/pull/940#issue-713099296) and also "issuecomment" type comments (example: https://github.com/chaoss/augur/pull/940#issuecomment-703302800)
 
 ## TODO
 * Add in 2-way contribution attribution (for Github assignees)
