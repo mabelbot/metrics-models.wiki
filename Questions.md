@@ -1,4 +1,5 @@
 ## Questions
+* 08/24 Schema github2 doesn't have the issue_title_analyzed field, even though it seems like it should https://github.com/chaoss/grimoirelab-elk/blob/master/schema/github2_issues.csv
 * Field is_github_comment in `github2` schema - when is it used if there are no pull requests fetched?
 * For enrichment `github2` - is review_comment the only type of comment there will ever be on a pull request? 
 * How many levels (project/project1) should be used?
