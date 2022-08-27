@@ -12,7 +12,15 @@
 
 * **Bug: Missed PR Comments**
     * Status: Investigating (08/26/2022)
-    * Description of bug: While running the index combine for github2 PR request comments, only some of the discussion is captured for a given PR. 
+    * Description of bug: While running the index combine for github2 PR request comments, only some of the discussion is captured for a given PR. For example only these are showing up for 940
+    `https://github.com/chaoss/augur/pull/940#discussion_r499272394
+https://github.com/chaoss/augur/pull/940#pullrequestreview-501645443
+https://github.com/chaoss/augur/pull/940#discussion_r499272056
+https://github.com/chaoss/augur/pull/940#pullrequestreview-501645568
+https://github.com/chaoss/augur/pull/940#pullrequestreview-501645269
+https://github.com/chaoss/augur/pull/940#discussion_r499279636
+https://github.com/chaoss/augur/pull/940#pullrequestreview-501651563
+https://github.com/chaoss/augur/pull/940#discussion_r499272241
 
 ## TODO
 * Add in 2-way contribution attribution (for Github assignees)
