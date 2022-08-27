@@ -49,3 +49,6 @@ From meeting August 19, 2022
 * Generate figures
 * Except for the CR, you can add 1 or 2 figures to show the count of the people (best way to display count of people at each month)
 
+
+## Progress Log
+**Week Aug 19 - Aug 26: ** Implemented `github2` support for PR comments, performed testing to make sure Github events are all included in enriched index, fixed UUIDs discrepancy leading to omitted results, wrote documentation, generated figure for Wiki. 
