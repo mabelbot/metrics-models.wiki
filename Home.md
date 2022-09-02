@@ -34,4 +34,5 @@ Note that these methods can be used together as well, but interpreting the resul
 
 ## Conversion Rate - Example Calculation Intervals Explained
 <img width="861" alt="Screen Shot 2022-08-26 at 6 11 24 PM" src="https://user-images.githubusercontent.com/70232089/187008479-2e53ae9d-40cf-48b0-b457-e56029154b9d.png">
+The month offset between the numerator and denominator is to allow time for "conversions" to happen.
 
