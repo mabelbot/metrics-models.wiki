@@ -27,7 +27,7 @@ Currently, each run of the metric model code will calculate ONE type of conversi
 
 ## Conversion Rate - Calculation Modes Possible
 * **Cutoff-based:** Use this mode for numerical-based conversion rate calculation. This is the method most similar to that seen in CHAOSS metrics such as New Contributors and Occasional Contributors. 
-    * Example: Level d1 - $[1, 10)$ contributions
+    * Example: Level d1 - $1 \leq c < 10$ where $c =$ number of contributions in specified tracking interval. 
 * **Action-based:** Use this mode for designating different contributor funnel levels based on what **type** of contributions they make. If not also using the cutoff-based method in conjunction (which is recommended) - the types of contributions assigned to the upper level may NOT be a superset of the lower level - or else the calculation does not make sense.
 
 Note that these methods can be used together as well, but interpreting the results may be more difficult as there are multiple variables.
