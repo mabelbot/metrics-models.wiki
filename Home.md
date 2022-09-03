@@ -1,5 +1,5 @@
 # Welcome to the metrics-models wiki!
-This is the draft metrics model for Conversion Rate. The issue this resolves is https://github.com/chaoss/community/issues/305. Code references implementations in https://github.com/grimoirelab-gitee/metrics_model. This also serves as the Work Product page for GSOC (following the guidelines here: https://developers.google.com/open-source/gsoc/help/work-product) 
+This is the draft metrics model for Conversion Rate. The issue this resolves is Issue 305[^1]. Code references implementations in https://github.com/grimoirelab-gitee/metrics_model. This also serves as the Work Product page for GSOC (following the guidelines here: https://developers.google.com/open-source/gsoc/help/work-product) 
 
 ## Conversion Rate - Roadmap
 Currently the aim is to make the workflow smoother for Github, create a visualization, and flesh out the documentation for the config file.
@@ -47,3 +47,4 @@ The keywords project and community can be the same in some cases, but not when t
 <img width="861" alt="Screen Shot 2022-08-26 at 6 11 24 PM" src="https://user-images.githubusercontent.com/70232089/187008479-2e53ae9d-40cf-48b0-b457-e56029154b9d.png">
 The month offset between the numerator and denominator is to allow time for "conversions" to happen.
 
+[^1]: https://github.com/chaoss/community/issues/305
