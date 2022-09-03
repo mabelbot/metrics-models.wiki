@@ -37,8 +37,10 @@ Note that these methods can be used together as well, but interpreting the resul
 
 ## Conversion Rate - Levels of Analysis
 1. **Repo**: To be used on a single repo or collection of repos that can be analyzed together (in the latter case consider project level). 
-2. **Project**: To be used on a collection of repos that comprise a project.
+2. **Project**: To be used on a collection of repos that comprise a project. 
 3. **Community**: To be used on entire communities or organizations [to be implemented]
+
+The keywords project and community can be the same in some cases, but not when there are multiple levels (see Kubernetes) (an example is a SIG)
 
 
 ## Conversion Rate - Example Calculation Intervals Explained
