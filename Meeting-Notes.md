@@ -21,3 +21,13 @@ Attendees: Yehui, Mabel
 Structure: grimoirelab hosted by server. We have a frontend, frontend score will be replaced by gitee index .
 
 All 3 will be contributed to chaoss once the service is launched towards the end of the year. Various companies teams are working on these solutions. Backend is focusing on gitee and they will cover github datasources once Compass is launched. They will support 2 code hosting platforms maybe in the future, gitlab but they are not focusing on that now. 
+
+
+## 9/2
+Attendees: Yehui, Mabel
+* Show work done this week
+* Discuss separating "repo" from "project"
+* Potential for adding attendee relationships - but this is not necessarily required as when these attendees make contributions they will be covered by another event type.
+* Write guidelines for how to use the config file - suggested D1/D2 event types, for example
+* Testing possibilities: json premade dataset for some tests, other tests which can be run on regular Grimoirelab indexes in another file (test-driven development is not required for projects like this and won't necessarily be the best approach either)
+* Next meeting 9/6 - prepare everything for GSOC final submission
