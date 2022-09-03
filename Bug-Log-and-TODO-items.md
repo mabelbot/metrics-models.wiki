@@ -55,4 +55,4 @@ From meeting August 19, 2022
 ## Progress Log
 **Week Aug 19 - Aug 26:** Implemented `github2` support for PR comments, performed testing to make sure Github events are all included in enriched index, fixed UUIDs discrepancy leading to omitted results, wrote documentation, generated figure for Wiki. Worked on debugging the SortingHat bug where users do not end up in the SortingHat database after github2 and githubql enrich (add_sh_identity method may be to do with this). 
 
-**Week Aug 26 - Sep 2:** Write documentation, refactor `aggregate.py` plus adding the following features: support for 2 types of cutoff mode, allow/disallow multiple conversions, separate event types tracked for numerator/denominator, write tests. Add multilevel support (which will allow overlapping graphs)
+**Week Aug 26 - Sep 2:** Write documentation, refactor `aggregate.py` plus adding the following features: support for 2 types of cutoff mode, allow/disallow multiple conversions, separate event types tracked for numerator/denominator, write tests. Add multilevel support (which will allow overlapping graphs), add project tag to output. 
