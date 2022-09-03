@@ -12,6 +12,13 @@
 
 The `conf.yaml` file controls all the parameters and pre-processing filters for calculating the constituent metrics and also for the metric model algorithm. It is divided into sections that control different parts of the workflow. 
 
+
+| Parameter        | Description           | Required |
+| ------------- |-------------| -----|
+| `url`     | Elasticsearch Connection string. Example: "https://user:password@ip:port"| True |
+| `tracking-params`:`tracking_interval_num_months`      | tbd      |   tbd |
+| tbd | tbd      |    tbd |
+
 ### [url:] 
 
 - **url:** Connection string. Example: "https://user:password@ip:port" (Required)
@@ -31,7 +38,6 @@ This enricher is used for calculating the Conversion Rate metric model. It is be
 
 Rich data obtained from raw:
 - Github
-    - Test
 - GithubQL (Events)
 - Github2 
 - Processes the following information about issues: 
