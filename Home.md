@@ -1,4 +1,8 @@
-# Welcome to the Conversion Rate metrics-models wiki!
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/70232089/188285310-96a83c5a-ac75-4aea-a631-4e016e6d770f.png"/>
+</p>
+<h2 align=center> Welcome to the Conversion Rate metrics-models wiki! </h2>
+
 This is the draft metrics model for Conversion Rate. The issue this resolves is [Issue 305](https://github.com/chaoss/community/issues/305). Code references implementations in https://github.com/grimoirelab-gitee/metrics_model. This also serves as the Work Product page for GSOC (following the guidelines here: https://developers.google.com/open-source/gsoc/help/work-product) 
 
 ## Conversion Rate - Roadmap
