@@ -35,6 +35,11 @@ Note that these methods can be used together as well, but interpreting the resul
 1. **Multiple conversions of the same uuid over time are not permitted**, unless the option `allow_multiple_conversions` is set to `True`. The recommended value is `False` because of a scenario which can be illustrated by the following example: (it does not matter if January - June is the first collection interval for the metrics model, or there are ones before it.) Assume that person 'a6ad4707985ba75c0c932b23f5a1b4c7d6ed5bbd' made 2 qualifying D1 contributions during May, which is within the collection interval of January - June (inclusive). Then, by the end of July, the person had made 3 qualifying D2 contributions. So, this counts as a conversion for the month of July. However, when the collection interval moves to February - July - the same 2 D1 and D2 contributions will be counted again, and another conversion is recorded for the same person and the same actions in August. When `allow_multiple_conversions` is set to `False`, only ONE (the first) conversion is recorded for a given `uuid`. 
 
 
+## Conversion Rate - Levels of Analysis
+1. Repo
+2. Project
+3. Community
+
 
 ## Conversion Rate - Example Calculation Intervals Explained
 <img width="861" alt="Screen Shot 2022-08-26 at 6 11 24 PM" src="https://user-images.githubusercontent.com/70232089/187008479-2e53ae9d-40cf-48b0-b457-e56029154b9d.png">
