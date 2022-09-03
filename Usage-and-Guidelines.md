@@ -17,11 +17,8 @@ The `conf.yaml` file controls all the parameters and pre-processing filters for 
 | ------------- |-------------| -----|
 | `url`     | Elasticsearch Connection string. Example: "https://user:password@ip:port"| True |
 | `tracking-params`:`tracking_interval_num_months`      | tbd      |   tbd |
-| tbd | tbd      |    tbd |
+| `from_date` | Date from which tracking should start, if not provided, defaults to date of first contribution in repo/project/community.      |    False |
 
-### [url:] 
-
-- **url:** Connection string. Example: "https://user:password@ip:port" (Required)
 
 ### [general:]
 
