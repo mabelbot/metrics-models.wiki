@@ -3,7 +3,7 @@
 2. You can run micro mordred or regular SirMordred (additional info can be found here https://github.com/grimoirelab-gitee/grimoirelab/wiki/How-to-run-grimoirelab-gitee%3F). Micro Mordred is sufficient provided you provide the backends as arguments manually.
 3. To collect data from Github, make sure the `github`, `github2:issue`, `github2:pull`, and `githubql` backends are run first (including enrichment). Make a note of the enriched index names.
 4. Clone this repository in the same place other grimoirelab components are cloned to.
-5. Create a `conf.yaml` file. An example config file can be found here: [conf.yaml](https://github.com/mabelbot/metrics-models/blob/main/conf.yaml), and the guidelines are found below.
+5. Set your parameters in the `conf.yaml` file. An example config file can be found here: [conf.yaml](https://github.com/mabelbot/metrics-models/blob/main/conf.yaml), and the guidelines are found below.
 6. Run `conversion_rate.py`
 7. Visualize the contents of the final out index in Kibana.
 
