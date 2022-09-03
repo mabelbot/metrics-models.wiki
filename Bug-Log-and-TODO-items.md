@@ -1,6 +1,6 @@
 * **Bug: SortingHat UUID Problem**
     * Status: Workaround placed (07/10/2022)
-    * Description of bug: Each of the Perceval backends (and enrichement) can produce distinct SortingHat UUIDs for the same person (for example the `github` vs `githubql` backends). This becomes a problem when we have to aggregate contributions - these people cannot be seen as disparate. Currently, the workaround is to combine the user's uuids in their Sorting Hat profile by querying the API using their usernames dynamically.
+    * Description of bug: Each of the Perceval backends (and enrichment) can produce distinct SortingHat UUIDs for the same person (for example the `github` vs `githubql` backends). This becomes a problem when we have to aggregate contributions - these people cannot be seen as disparate. Currently, the workaround is to combine the user's uuids in their Sorting Hat profile by querying the API using their usernames dynamically.
 
 * **Bug: Users Not Found in SortingHat During Processing of `github2` data (aka people who only made issuecomment contributions ONLY are not included in Sortinghat)**
     * Status: Investigating (08/25/2022)
