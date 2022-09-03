@@ -50,7 +50,7 @@ From meeting August 19, 2022
 * How to verify the result and check your documentations (testing)
 * Generate figures
 * Except for the CR, you can add 1 or 2 figures to show the count of the people (best way to display count of people at each month)
-
+* Option to remove bots
 
 ## Progress Log
 **Week Aug 12 - Aug 19:** Separate 'CreatedEvent' issue vs pull request, debug conversion rate parameters, introduce support for issue comments, optimize SortingHat combination work to reduce redundant work, refactor conversion_rate.py (init / kwargs handling)
