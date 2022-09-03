@@ -29,8 +29,12 @@ Currently, each run of the metric model code will calculate ONE type of conversi
 * **Cutoff-based:** Use this mode for numerical-based conversion rate calculation. This is the method most similar to that seen in CHAOSS metrics such as New Contributors and Occasional Contributors. 
     * Example: Level d1 requirement: $1 \leq c < 10$ where $c =$ number of contributions in specified denominator tracking interval. Level d2 requirement: $10 \leq c < \inf$ where $c =$ number of contributions in specified numerator tracking interval. 
 * **Action-based:** Use this mode for designating different contributor funnel levels based on what **type** of contributions they make. If not also using the cutoff-based method in conjunction (which is recommended) - the types of contributions assigned to the upper level may NOT be a superset of the lower level - or else the calculation does not make sense.
-
 Note that these methods can be used together as well, but interpreting the results may be more difficult as there are multiple variables.
+
+## Conversion Rate - Constraints on Multiple Conversions
+1.** Multiple conversions of the same uuid over time is not permitted**, unless the option `allow_multiple_conversions` is set to `True`. The recommended value is `False` because of a scenario which can be illustrated by the following example: (it does not matter if the first collection interval is January - June or sometime the year before, etc.) Assume that person 'a6ad4707985ba75c0c932b23f5a1b4c7d6ed5bbd' made 2 qualifying D1 contributions during May, which is within the collection interval of January - June (inclusive). Then, by the end of July, the person had made 3 qualifying D2 contributions. So, this counts as a conversion for the month of July. However, when the collection interval moves to February - July - the same 2 D1 and D2 contributions will be counted again, and another conversion is recorded for the same person and the same actions. 
+
+
 
 ## Conversion Rate - Example Calculation Intervals Explained
 <img width="861" alt="Screen Shot 2022-08-26 at 6 11 24 PM" src="https://user-images.githubusercontent.com/70232089/187008479-2e53ae9d-40cf-48b0-b457-e56029154b9d.png">
