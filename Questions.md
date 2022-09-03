@@ -10,5 +10,5 @@
     * Changing the base branch
     * Deleting branches
     * Self assigning a PR
-
+* What is *  'issue_index': Issue index in https://github.com/grimoirelab-gitee/metrics_model
  
