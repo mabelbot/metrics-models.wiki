@@ -3,7 +3,7 @@
 </p>
 <h2 align=center> Welcome to the Conversion Rate metrics-models wiki! </h2>
 
-This is the draft metrics model for Conversion Rate. The issue this resolves is [Issue 305](https://github.com/chaoss/community/issues/305). Code references implementations in https://github.com/grimoirelab-gitee/metrics_model. This also serves as the Work Product page for GSOC (following the guidelines here: https://developers.google.com/open-source/gsoc/help/work-product) 
+This is the homepage for CHAOSS' new draft metrics model for Conversion Rate. The issue this resolves is [Issue 305](https://github.com/chaoss/community/issues/305). Code references implementations in https://github.com/grimoirelab-gitee/metrics_model. This also serves as the Work Product page for GSOC (following the guidelines here: https://developers.google.com/open-source/gsoc/help/work-product) 
 
 ## Conversion Rate - Roadmap
 Currently the aim is to make the workflow smoother for Github, create a visualization, and flesh out the documentation for the config file.
