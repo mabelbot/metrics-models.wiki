@@ -12,7 +12,8 @@ May have to bundle a sortinghat tools module with the Metric Model. Repository l
 Currently, each run of the metric model code will calculate ONE type of conversion rate (level X to level Y only, for example)
 
 ## Conversion Rate - Types of Contributions Supported (by platform)
-1. **Github:** Creation of issues, creation of PRs, various actions taken on "Github Issues" (aka either a PR or an Issue), comments on both issues and PRs. Supports some, but not all of https://docs.github.com/en/developers/webhooks-and-events/events. These are the types of events tracked by the metric model currently. Each of these events can be assigned to one or more "developer funnel" levels in the `conf.yaml` file for flexible analysis. _Note that for `projects.json` - the data source will be denoted `github` if you would like to collect any of the following data. _
+1. **Github:** Creation of issues, creation of PRs, various actions taken on "Github Issues" (aka either a PR or an Issue), comments on both issues and PRs. Supports some, but not all of https://docs.github.com/en/developers/webhooks-and-events/events. These are the types of events tracked by the metric model currently. Each of these events can be assigned to one or more "developer funnel" levels in the `conf.yaml` file for flexible analysis. 
+_Note that for `projects.json` - the data source you should put is `github` if you would like to collect any of the following data._
     * 'AddedToProjectEvent'
     * 'ClosedEvent'
     * 'CreatedEvent'
