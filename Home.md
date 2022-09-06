@@ -5,8 +5,8 @@
 
 This is the homepage for CHAOSS' new draft metrics model for Conversion Rate. The issue this resolves is [Issue 305](https://github.com/chaoss/community/issues/305). Code references implementations in https://github.com/grimoirelab-gitee/metrics_model. This also serves as the Work Product page for GSOC (following the guidelines here: https://developers.google.com/open-source/gsoc/help/work-product) 
 
-**Mentors**
-Thank you to my mentor Yehui Wang who helped this project along smoothly and to help me explore new directions. This project would not have been possible without him. 
+**Mentors:**
+Thank you to my mentors Yehui Wang, Sean Goggins, and Venu (and the rest of the CHAOSS team!) who helped this project along smoothly and to help me explore new directions. This project would not have been possible without them. 
 
 
 ## Conversion Rate - Roadmap
