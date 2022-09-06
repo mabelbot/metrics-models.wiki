@@ -5,6 +5,10 @@
 
 This is the homepage for CHAOSS' new draft metrics model for Conversion Rate. The issue this resolves is [Issue 305](https://github.com/chaoss/community/issues/305). Code references implementations in https://github.com/grimoirelab-gitee/metrics_model. This also serves as the Work Product page for GSOC (following the guidelines here: https://developers.google.com/open-source/gsoc/help/work-product) 
 
+**Mentors**
+Thank you to my mentor Yehui Wang who helped this project along smoothly and to help me explore new directions. This project would not have been possible without him. 
+
+
 ## Conversion Rate - Roadmap
 Currently the aim is to make the workflow smoother for Github, create a visualization, and flesh out the documentation for the config file.
 Next, we will add a few more contribution types, including to distinguish leadership roles, both manually and by trace data (also allowing more developer levels). Integration of this metric model (and others) as a part of Chaoss Compass (https://github.com/open-metrics-code) is planned in the near future.
