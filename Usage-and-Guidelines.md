@@ -16,7 +16,8 @@ The `conf.yaml` file controls all the parameters and pre-processing filters for 
 | Parameter        | Description           | Required |
 | ------------- |-------------| -----|
 | `url`     | Elasticsearch Connection string. Example: "https://user:password@ip:port"| True |
-| `general`:`json_file` | json File that contains projects and repositories to analyze (similar to GrimoireLab's `projects.json`) | True |
+| `general`:`json_file` | path to .json file that contains projects and repositories to analyze (similar to GrimoireLab's `projects.json`) | True |
+| `general`:`level` | String representing the level at which to analyze conversion rate. Choose from `repo`, `project`, or `community` (latter is TBD). Each repo/project specified will be enriched to its own index. | True |
 | `tracking-params`:`tracking_interval_num_months`      | tbd      |   tbd |
 | `from_date` | Date from which tracking should start, if not provided, defaults to date of first contribution in repo/project/community.      |    False |
 
