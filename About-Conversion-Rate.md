@@ -1,1 +1,2 @@
-Placeholder
+[2022 GSOC Project Description](https://summerofcode.withgoogle.com/programs/2022/projects/0dSXth1I)
+[2022 GSOC Proposal Link](https://docs.google.com/document/d/1PhX8grjoh6XFrwl7KgnnR1OkyNZg9QoKYEoMvKiTxDo/edit?usp=sharing)
