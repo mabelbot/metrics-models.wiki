@@ -1,1 +1,1 @@
-Test
+Visit https://chaoss.community/participate/
