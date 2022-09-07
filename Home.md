@@ -25,7 +25,7 @@ Thank you to my mentors Yehui Wang, Sean Goggins, and Venu (and the rest of the 
 ## Conversion Rate - Roadmap
 This repository currently contains the code for the conversion rate metric model itself, and a proposed testing framework for metric models. It will be integrated into the Chaoss Compass after work on the Chaoss Compass foundations is completed. It currently is available as an optional, standalone plugin to the GrimoireLab stack. It also should be cross-checked with its parallel implementation by @Tieway59 prior to integrating it.
 
-Currently the aim is to make the workflow smoother for Github, create a more flexible and fully featured visualization, and flesh out the documentation for the config file.
+Currently the aim is to make the workflow smoother for Github, create a more flexible and fully featured visualization, and flesh out the documentation for the config file. There are some non-essential bugs to fix as well - however they do not impact the conversion rate as is and are largely just quirks. 
 
 Next, we will add a few more contribution types, including to distinguish leadership roles, both manually and by trace data (also allowing more developer levels). Integration of this metric model (and others) as a part of Chaoss Compass (https://github.com/open-metrics-code) is planned in the near future.
 
