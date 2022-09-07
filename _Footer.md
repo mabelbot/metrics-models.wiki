@@ -1,1 +1,1 @@
-Visit https://chaoss.community/participate/
+Wiki authored by @mabelbot. Visit https://chaoss.community/ for more CHAOSS.
