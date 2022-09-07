@@ -4,6 +4,7 @@
 <h2 align=center> Welcome to the Conversion Rate metrics-models wiki! </h2>
 
 This is the homepage for CHAOSS' new draft metrics model for Conversion Rate. The issue this resolves is [Issue 305](https://github.com/chaoss/community/issues/305). Code references implementations in https://github.com/grimoirelab-gitee/metrics_model. This also serves as the Work Product page for GSOC (following the guidelines here: https://developers.google.com/open-source/gsoc/help/work-product) 
+> From Issue #305
 > The conversion rate seeks to answer the question: What are the rates at which new contributors become more sustained contributors?
 
 > The conversion rate metric is primarily aimed at identifying how new community members become more sustained contributors over time. However, the conversion rate metric can also help understand the changing roles of contributors, how a community is growing or declining, and paths to maintainership within an open source community.
