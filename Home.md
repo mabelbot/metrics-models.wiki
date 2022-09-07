@@ -23,8 +23,10 @@ Thank you to my mentors Yehui Wang, Sean Goggins, and Venu (and the rest of the 
 
 
 ## Conversion Rate - Roadmap
-Currently the aim is to make the workflow smoother for Github, create a visualization, and flesh out the documentation for the config file.
+This repository currently contains the code for the conversion rate metric model itself, and a proposed testing framework for metric models. It will be integrated into the Chaoss Compass after work on the Chaoss Compass foundations is completed. It currently is available as an optional, standalone plugin to the GrimoireLab stack. It also should be cross-checked with its parallel implementation by @Tieway59 prior to integrating it.
+Currently the aim is to make the workflow smoother for Github, create a more flexible and fully featured visualization, and flesh out the documentation for the config file.
 Next, we will add a few more contribution types, including to distinguish leadership roles, both manually and by trace data (also allowing more developer levels). Integration of this metric model (and others) as a part of Chaoss Compass (https://github.com/open-metrics-code) is planned in the near future.
+The code can be easily tweaked to work with CHAOSS' Augur Stack in the future. 
 May have to bundle a sortinghat tools module with the Metric Model. Repository level
 Currently, each run of the metric model code will calculate ONE type of conversion rate (level X to level Y only, for example)
 
@@ -70,6 +72,7 @@ The keywords project and community can be the same in some cases, but not when t
 
 The month offset between the numerator and denominator is to allow time for "conversions" to happen.
 
-
+## Conversion Rate as a GSOC Project - Challenges and Learnings
+The Conversion Rate was a very unstructured project; its free form nature was unlike any other project I had embarked on before. Going off of very little structure and having to weigh pros and cons of approaches that had nothing comparable in the codebase already was probably the most challenging part. The project was far more independent than comparable projects from educational contexts with meetings with mentors only occurring once a week. The initial GSOC contributor summit was probably the most helpful collection of information and it is from there that I learned the rest of the skills needed to complete a GSOC project. I am glad I had the foresight to keep track of all bugs, questions, answers, and progress (plus writing descriptive and full commit messages, and a wiki - my first time doing a wiki) - it ended up, as always, very important even working by myself. I gained invaluable experience working on developing flexible code that others will use in the future and which also plugs into different components of its stack. 
 
 
