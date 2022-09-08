@@ -21,8 +21,9 @@ The `conf.yaml` file controls all the parameters and pre-processing filters for 
 | `general`:`out_index_base` | String representing the prefix of the name of the output index for the first enrich step. | True | 
 | `general`:`data_sources` | Array of strings representing the data sources from `projects.json` that the conversion rate calculation should consider, and also the backends that will be used in the first enrich step. | True | 
 | `general`:`run_combine` | Boolean representing if the combination (first enrich) step should be run again as well as the second enrich step. If `False`, only the aggregation (second enrich) step will be run. Useful to set to False if you only changed the `tracking-params` and/or `conversion-params` | True | 
-| `tracking-params`:`tracking_interval_num_months`      | tbd      |   tbd |
-| `from_date` | Date from which tracking should start, if not provided, defaults to date of first contribution in repo/project/community.      |    False |
+| `tracking-params`:`tracking_interval_num_months`      | Integer number of past months the conversion rate calculation should take data from. In other words how far should it "look back" for valid contributions?      | True |
+| `tracking-params`:`from_date`| String `YYYY-MM-DD` that the conversion rate should start tracking contribution data from. Otherwise, if not provided, defaults to date of first contribution in repo/project/community. | False | 
+| `conversion-params`:`denominator-cutoff`|||
 
 
 ## Conversion Rate Enricher Info
