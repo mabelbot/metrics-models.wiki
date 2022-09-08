@@ -66,7 +66,9 @@ Issue #3:
     * Status: Resolved (08/26/2022)
     * Description of bug: While running the index combine for github2 PR request comments, only some of the discussion is captured for a given PR. For example only these are showing up for 940, but there are more. So there are not really any missed PR request comments, but we need to make sure the other backends were able to retrieve these for total completion. This may be due to the fact the initial PR also contains an issue (https://github.com/chaoss/augur/pull/940#issue-713099296) and also "issuecomment" type comments (example: https://github.com/chaoss/augur/pull/940#issuecomment-703302800). So the way the metric model counts certain types of contributions is complete, but does NOT proceed in the way that's natural from eyeballing the pull request page on Github. 
 
-
+* **Bug: Missing time fields**
+    * Status: Investigating (08/28/2022)
+    * Description of bug: elasticsearch.exceptions.RequestError: RequestError(400, 'search_phase_execution_exception', 'No mapping found for [grimoire_creation_date] in order to sort on') while running search in `aggregate.py`
 ```
 https://github.com/chaoss/augur/pull/940#discussion_r499272394
 https://github.com/chaoss/augur/pull/940#pullrequestreview-501645443
