@@ -5,7 +5,7 @@
 4. Clone this repository in the same place other grimoirelab components are cloned to.
 5. Set your parameters in the `conf.yaml` file. An example config file can be found here: [conf.yaml](https://github.com/mabelbot/metrics-models/blob/main/conf.yaml), and the guidelines are found below.
 6. Run `conversion_rate.py`. Each run can calculate a series of conversion rates for one type of conversion for either a single repo or a project. Multithreading can be used if multiple projects are needed - however all results will be appended to the same output index specified in the config file (postprocessing may be needed in the latter case). If you have multiple projects, you will get different output indexes and their names will be prefixed by the `final-out-index` string parameter.
-7. Visualize the contents of the final out index in Kibana.
+7. Visualize the contents of the final out index in Kibana, Kibiter or export the data to your desired visualization software.
 
 
 ## conf.yaml (Configuration File)
