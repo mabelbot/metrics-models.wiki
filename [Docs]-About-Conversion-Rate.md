@@ -7,7 +7,7 @@
 
 > The conversion rate metric is primarily aimed at identifying how new community members become more sustained contributors over time. However, the conversion rate metric can also help understand the changing roles of contributors, how a community is growing or declining, and paths to maintainership within an open source community.
 
-Objectives (why)
+**Objectives (why)**
 * Observe if new members are becoming more involved with an open source project
 * Observe if new members are taking on leadership roles within an open source project
 * Observe if outreach efforts are generating new contributors to an open source project
