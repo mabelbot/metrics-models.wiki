@@ -70,7 +70,8 @@ Note that these methods can be used together as well, but interpreting the resul
 The keywords project and community can be the same in some cases, but not when there are multiple levels (see Kubernetes) (an example is a SIG)
 
 ## Conversion Rate - Metric Model Workflow
-<img width="2054" alt="Conversion Levels Components" src="https://user-images.githubusercontent.com/70232089/189047274-46046a7d-af86-4a0f-96f3-af69e1a34ef9.png">
+<img width="963" alt="Screen Shot 2022-09-07 at 11 10 57 PM" src="https://user-images.githubusercontent.com/70232089/189047454-e27cc32b-9257-4d5d-9a91-17f7bdb83d19.png">
+
 
 
 ## Conversion Rate - Example Calculation Intervals Explained
