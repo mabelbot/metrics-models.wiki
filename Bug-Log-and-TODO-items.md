@@ -1,4 +1,5 @@
 * **Bug: SortingHat UUID Problem**
+* **Bug: SortingHat UUID Problem**
     * Status: Workaround placed (07/10/2022)
     * Description of bug: Each of the Perceval backends (and enrichment) can produce distinct SortingHat UUIDs for the same person (for example the `github` vs `githubql` backends). This becomes a problem when we have to aggregate contributions - these people cannot be seen as disparate. Currently, the workaround is to combine the user's uuids in their Sorting Hat profile by querying the API using their usernames dynamically.
 
@@ -54,10 +55,14 @@ From meeting August 19, 2022
 * Add multithreading option?
 
 ## Progress Log
+** Before:** Porting info from repository - so this is under construction. Learn tricky uses of debugger, logging convention for Grimoirelab
+
+**Week Aug 5 - Aug 12:** Debug conversion rate by implementing a "lag time"
+
 **Week Aug 12 - Aug 19:** Separate 'CreatedEvent' issue vs pull request, debug conversion rate parameters, introduce support for issue comments, optimize SortingHat combination work to reduce redundant work, refactor conversion_rate.py (init / kwargs handling)
 
 **Week Aug 19 - Aug 26:** Implemented `github2` support for PR comments, performed testing to make sure Github events are all included in enriched index, fixed UUIDs discrepancy leading to omitted results, wrote documentation, generated figure for Wiki. Worked on debugging the SortingHat bug where users do not end up in the SortingHat database after github2 and githubql enrich (add_sh_identity method may be to do with this). 
 
 **Week Aug 26 - Sep 2:** Write documentation, refactor `aggregate.py` plus adding the following features: support for 2 types of cutoff mode, allow/disallow multiple conversions, separate event types tracked for numerator/denominator, write tests. Add multilevel support (which will allow overlapping graphs), add project tag to output. Familiarize with CHAOSS compass. Work on preparing work for final submission and pre-answering questions https://developers.google.com/open-source/gsoc/help/evaluations#final_1
 
-**Week Aug 2 - Sep 9:** Write documentation (including documentation for `conf.yaml`), refactor and clean methods in conversion_rate.py, continue to add multilevel support, add assignee-assigner support. 
+**Week Aug 2 - Sep 9:** Write documentation (including documentation for `conf.yaml`), refactor and clean methods in conversion_rate.py, continue to add multilevel support, add assignee-assigner support. Add in ability for Conversion Rate to exclude bot users. 
