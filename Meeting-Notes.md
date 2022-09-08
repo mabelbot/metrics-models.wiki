@@ -1,3 +1,12 @@
+## 8/12
+Attendees: Yehui, Mabel
+* TO DO: add support for more roles and also integrate Github2 data (include config file implementation)
+    * Send mail to Taiwei (CC: Yehui, Sean, Venu) to see if we can have additional sync up and provide progress.
+        * Fridays? Weekend? Send mail today.
+    * Consider to make work to be ended before GSOC (think about endpoint for GSOC, I already begin thinking about this)
+    * Testing:
+        * Not that high priority, but can look at Perceval. Unit test is one way of verification but there are more other ways. integration/module
+
 ## 8/19
 Attendees: Yehui, Mabel
 * Show effect of a 6 month lag time on the final visualization
