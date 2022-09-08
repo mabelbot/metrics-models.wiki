@@ -106,9 +106,9 @@ From meeting August 19, 2022
 
 **Week Jul 29 - Aug 5:** Implement conversion rate calculation with only Github and Githubql data.
 
-**Week Aug 5 - Aug 12:** Add option to conversion rate by implementing a "lag time", debugging conversion rate aggregation code
+**Week Aug 5 - Aug 12:** Add option to conversion rate by implementing a "lag time", debugging conversion rate aggregation code.
 
-**Week Aug 12 - Aug 19:** Separate 'CreatedEvent' issue vs pull request, debug conversion rate parameters, introduce support for issue comments, optimize SortingHat combination work to reduce redundant work, refactor conversion_rate.py (init / kwargs handling)
+**Week Aug 12 - Aug 19:** Separate 'CreatedEvent' issue vs pull request, debug conversion rate parameters, introduce support for issue comments, optimize SortingHat combination work to reduce redundant work, refactor conversion_rate.py (init / kwargs handling). Begin integrating `github2` support for issues. 
 
 **Week Aug 19 - Aug 26:** Implemented `github2` support for PR comments, performed testing to make sure Github events are all included in enriched index, fixed UUIDs discrepancy leading to omitted results, wrote documentation, generated figure for Wiki. Worked on debugging the SortingHat bug where users do not end up in the SortingHat database after github2 and githubql enrich (add_sh_identity method may be to do with this). 
 
