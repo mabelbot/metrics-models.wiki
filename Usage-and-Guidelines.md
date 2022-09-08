@@ -42,3 +42,5 @@ Rich data obtained from raw:
 
 TODO
 - Integrate the timeline occurrence into the raw data fetching instead of workaround
+
+## Visualizing Results (Kibiter/Kibana example)
