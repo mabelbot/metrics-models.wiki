@@ -102,7 +102,7 @@ From meeting August 19, 2022
 * Add multithreading option?
 
 ## Progress Log
-** Before:** Porting info from repository - so this is under construction. Learn tricky uses of debugger, logging convention for Grimoirelab
+**Before:** Porting info from repository - so this is under construction. Learn tricky uses of debugger, logging convention for Grimoirelab
 
 **Week Jul 29 - Aug 5:** Implement conversion rate calculation with only Github and Githubql data.
 
