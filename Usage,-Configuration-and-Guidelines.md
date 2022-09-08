@@ -48,7 +48,9 @@ TODO
 - Integrate the timeline occurrence into the raw data fetching instead of workaround
 
 ## projects.json Configuration File)
-Similar to https://chaoss.github.io/grimoirelab-tutorial/docs/getting-started/projects-json/. The structure is slightly more constrained, as it stands. Project names MUST be specified, even if using the repo level - for naming conventions to work properly. If using repo level, the project name will not be used for anything beyond index naming convention.
+Similar to https://chaoss.github.io/grimoirelab-tutorial/docs/getting-started/projects-json/. 
+
+The structure is slightly more constrained, as it stands. Project names MUST be specified, even if using the repo level - for naming conventions to work properly. If using repo level, the project name will not be used for anything beyond index naming convention.
 
 ## Visualizing Results (Kibiter/Kibana example)
 tbd
