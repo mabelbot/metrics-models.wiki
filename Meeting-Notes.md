@@ -14,6 +14,7 @@ Attendees: Yehui, Mabel
 * We are going to make it public by end of this year around november
 * In that time I think it would be good to involve your MM into the service
 * Before we do this, we are working in this organization called open-metrics-code
+* Discuss TODO items for GSOC submission preparation and visualization. (see TODO file)
 
 
 ## 8/26
