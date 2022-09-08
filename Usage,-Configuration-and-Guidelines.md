@@ -23,8 +23,17 @@ The `conf.yaml` file controls all the parameters and pre-processing filters for 
 | `general`:`run_combine` | Boolean representing if the combination (first enrich) step should be run again as well as the second enrich step. If `False`, only the aggregation (second enrich) step will be run. Useful to set to False if you only changed the `tracking-params` and/or `conversion-params` | True | 
 | `tracking-params`:`tracking_interval_num_months`      | Integer number of past months the conversion rate calculation should take data from. In other words how far should it "look back" for valid contributions?      | True |
 | `tracking-params`:`from_date`| String `YYYY-MM-DD` that the conversion rate should start tracking contribution data from. Otherwise, if not provided, defaults to date of first contribution in repo/project/community. | False | 
-| `conversion-params`:`denominator-cutoff`|||
-
+| `conversion-params`:`denominator-cutoff`| Integer Minimum number of contributions needed to reach lower level for this conversion rate. If you do not want to use a cutoff-based method, leave it as 1. | True |
+| `conversion-params`:`numerator-cutoff`| Integer Minimum number of contributions needed to reach higher level for this conversion rate. If you do not want to use a cutoff-based method, leave it as 1. | True |
+| `conversion-params`:`final-out-index`| String base name for the output index for this conversion rate time series calculation  | True |
+| `conversion-params`:`denominator_events`| List of string names of events that should be considered as contributions for the lower level for this conversion rate. If you do not want to use an action-based method, leave it as all possible events (can find a list on the Home page of this wiki). | True |
+| `conversion-params`:`numerator_events`| List of string names of events that should be considered as contributions for the higher level for this conversion rate. If you do not want to use an action-based method, leave it as all possible events (can find a list on the Home page of this wiki). | True |
+| `conversion-params`:`allow_multiple_conversions` | Boolean representing if the same person should be allowed to convert multiple times. | True | 
+| `github-params`:`github_index` | String name of index containing enriched `github` backend data | True |
+| `github-params`:`githubql_index` | String name of index containing enriched `githubql` backend data | True |
+| `github-params`:`github2_issues_enriched_index` | String name of index containing enriched `github2:issue` backend data | True |
+| `github-params`:`github2_pull_enriched_index` | String name of index containing enriched `github2:pull` backend data | True |
+| `github-params`:`level`| String - one of 'repo', 'project', or 'community' representing what level to analyze results on. | True |
 
 ## Conversion Rate Enricher Info
 General info about this enricher: 
