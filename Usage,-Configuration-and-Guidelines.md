@@ -10,7 +10,7 @@
 
 ## conf.yaml (Configuration File)
 
-The `conf.yaml` file controls all the parameters and pre-processing filters for calculating the constituent metrics and also for the metric model algorithm. It is divided into sections that control different parts of the workflow. 
+The `conf.yaml` file controls all the parameters and pre-processing filters for calculating the constituent metrics and also for the metric model algorithm. It is divided into sections that control different parts of the workflow [ workflow image tbd ] . 
 
 
 | Parameter        | Description           | Required |
@@ -47,3 +47,4 @@ TODO
 - Integrate the timeline occurrence into the raw data fetching instead of workaround
 
 ## Visualizing Results (Kibiter/Kibana example)
+tbd
