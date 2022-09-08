@@ -1,4 +1,51 @@
-* **Bug: SortingHat UUID Problem**
+* **Bug: Conversion Rate Caveats**
+    * Status: Fixed (08/12/2022)
+    * Description of bug:
+    * Scenario: 
+        Calculating Conversion Rate as 
+        (# of users who are at level D2 at month n+1) / 
+        (# of users who are at level D1 but not D2 at month n).
+
+        * For example, the D1 cutoff can be least 2 contributions up to month x, and D2 cutoff can be at least 10 contributions up to month x. 
+    Contributions are counted cumulatively per month, and the number of contributions per person will only increase monotonically over time. For example, assess at 2017-04-01, 2017-05-01, etc.
+
+Issue #1:
+    For example if person B is at level D1, then jumps to level D2 in April 2017, then he has converted from D1-D2. 
+    He remains at level D2 for the rest of time, but each month, since he is simultaneously at both levels, then he completes the D1-D2 conversion multiple times. 
+    
+    Solution: 
+    - We assume that the levels are disjoint, meaning someone cannot simultaneously be level D1 and level D2, to fix the issue that people can "convert" multiple times, which does not make sense.
+    - There are 2 ways to implement this, trying out combinations of both
+        - Method A: Pass cutoffs to filter method
+        - Method B: Add filtering to numerator so once someone has joined numerator (converted) you can't count them again
+            - The problem is with people like Person A - they will never be counted
+Issue #2:
+    Suppose that person A makes > 10 contributions in their first month. They are immediately at level D2 when using monthly interval. Then, they are not counted in the denominator when using monthly interval. 
+        Should they be counted in the conversion rate? This could mean the conversion rate could be > 1. 
+        Before, to constrain the CR as <= 1 we had to make sure the uuids in numerator is a subset of the uuids in the denominator.
+    
+    Possible solutions? 
+    - Allow conversion rate to be > 1 when conceptually, it should not be? (current implementation)
+    - Extend denominator endpoint to 1 day before the numerator endpoint - meaning assess denominator at 2017-03-31 and numerator up to 2017-04-01 INSTEAD OF denominator at 2017-03-01 and numerator at 2017-04-01. This be achieved by specifying aggs offset ("offset": "-1d"). I think this person will have > 10 contributions already by then. So that might not work. What about an offset of half a month combined with the next solution for those who are not in it?
+    - Ignore people such as person A    
+    - Add a "first time contributor in this month" aspect to the D1 criteria (denominator)
+        - If it's their first time AND they already are in numerator, it also counts
+        - Problem is they don't get to the denominator a month before, they're in there at the SAME time so it doesn't register
+          and they already were in the numerator so they don't get counted again via the logic above. A solution may be to put them in the denom of the month before on a 2nd loop. This works so far.
+
+Issue #3:
+    - Since we count D levels cumulatively, there will be more and more people at lower D levels over time that maybe became inactive or just never leveled up. Thus, the denominator will grow possibly faster than the numerator making it so that it is harder to achieve a higher conversion rate over time (need more and more people to level up to achieve the same conversion rate as before, e.g. 0.75)
+        - It follows that a conversion rate of 0.75 is very good for a community that is old, and not very good for one that is very new in terms of ABSOLUTE conversions.
+    - This may not be what we want. I had planned a "lag time" solution to account for this
+    - We can also show ABSOLUTE conversions over time so that communities can compare the rate vs. absolute conversions
+    - Discuss?
+
+    - Suggestion: 
+        - Also include a graph of the Absolute count of conversions
+        - Instead of calculating from the beginning, maybe consider past 6 months (lag time, and people can adjust what lag time they want, can use this to measure impact of an event, such as a summit)
+        - Filter to define role of D1, D2 (roles could mean different things in different communities - they care about different things), currently not required for GSOC but can be good for future to make definition of the role flexible.
+    
+
 * **Bug: SortingHat UUID Problem**
     * Status: Workaround placed (07/10/2022)
     * Description of bug: Each of the Perceval backends (and enrichment) can produce distinct SortingHat UUIDs for the same person (for example the `github` vs `githubql` backends). This becomes a problem when we have to aggregate contributions - these people cannot be seen as disparate. Currently, the workaround is to combine the user's uuids in their Sorting Hat profile by querying the API using their usernames dynamically.
@@ -57,7 +104,9 @@ From meeting August 19, 2022
 ## Progress Log
 ** Before:** Porting info from repository - so this is under construction. Learn tricky uses of debugger, logging convention for Grimoirelab
 
-**Week Aug 5 - Aug 12:** Debug conversion rate by implementing a "lag time"
+**Week Jul 29 - Aug 5:** Implement conversion rate calculation with only Github and Githubql data.
+
+**Week Aug 5 - Aug 12:** Add option to conversion rate by implementing a "lag time", debugging conversion rate aggregation code
 
 **Week Aug 12 - Aug 19:** Separate 'CreatedEvent' issue vs pull request, debug conversion rate parameters, introduce support for issue comments, optimize SortingHat combination work to reduce redundant work, refactor conversion_rate.py (init / kwargs handling)
 
