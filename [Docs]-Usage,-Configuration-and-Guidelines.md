@@ -36,26 +36,6 @@ The `conf.yaml` file controls all the parameters and pre-processing filters for 
 | `github-params`:`github2_pull_enriched_index` | String name of index containing enriched `github2:pull` backend data | True |
 | `github-params`:`level`| String - one of 'repo', 'project', or 'community' representing what level to analyze results on. | True |
 
-## Conversion Rate Enricher Info
-General info about this enricher: 
-This enricher is used for calculating the Conversion Rate metric model. It is best used in conjunction with enrichers for other platforms, e.g. other than Github. This is the Github enricher. 
-
-Rich data obtained from raw:
-- Github
-- GithubQL (Events)
-- Github2 
-- Processes the following information about issues: 
-    - Issue author, issue author date/time.
-    - Issue events, their Github login and also date of event occurrence obtained through the timeline
-        - List of valid actions: https://docs.github.com/en/developers/webhooks-and-events/events/issue-event-types
-        - This API endpoint will be useful: https://api.github.com/repos/chaoss/augur/issues/49/timeline
-    - Reactions on the original issue, Github login of reactors and date of event
-- Processes the following information about pull requests:
-- Processes the following information about repositories * (what is the purpose of repo enriching?)
-
-
-TODO
-- Integrate the timeline occurrence into the raw data fetching instead of workaround
 
 ## projects.json Configuration File)
 Similar to https://chaoss.github.io/grimoirelab-tutorial/docs/getting-started/projects-json/. 
@@ -63,4 +43,6 @@ Similar to https://chaoss.github.io/grimoirelab-tutorial/docs/getting-started/pr
 The structure is slightly more constrained, as it stands. Project names MUST be specified, even if using the repo level - for naming conventions to work properly. If using repo level, the project name will not be used for anything beyond index naming convention.
 
 ## Visualizing Results (Kibiter/Kibana example)
-tbd
+This is an example of a use case of the Conversion Rate Metric Model for visualization. This is a dashboard which displays the monthly conversion rates of 2 1-repository projects for comparison against each other (Augur and GrimoireLab official repositories). There are many more things that can be done, but this is what we predict will be the most common use case. 
+
+<img width="1449" alt="Screen Shot 2022-09-12 at 9 42 31 AM" src="https://user-images.githubusercontent.com/70232089/189710673-6cac4914-42ae-4177-9977-cef6702a695d.png">
