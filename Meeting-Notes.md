@@ -205,3 +205,6 @@ Attendees: Yehui, Mabel
 * Write guidelines for how to use the config file - suggested D1/D2 event types, for example
 * Testing possibilities: json premade dataset for some tests, other tests which can be run on regular Grimoirelab indexes in another file (test-driven development is not required for projects like this and won't necessarily be the best approach either)
 * Next meeting 9/6 - prepare everything for GSOC final submission (this meeting ended up being skipped due to holidays)
+
+## 9/23
+tbd - Agenda: Go over new features added, Timelion visualization, review current state of CHAOSS Compass.
