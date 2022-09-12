@@ -84,21 +84,17 @@ https://github.com/chaoss/augur/pull/940#discussion_r499272241
   
 ## TODO
 * Add in community level
-* Add in catch for required parameters in conf.yaml to make them optional
+* Add in more catches for required parameters in conf.yaml to make them optional
 * Add in ability to set an upper cutoff on d2 other than `None`
 * Add in option for allowing repeat conversions AFTER a time cutoff
 * Allow different repositories for each perceval backend.? 
 * Add in 2-way contribution attribution (for Github assignees)
-* Decide which date to unify contributions on (created_at, updated_at, or grimoire_creation_date)
-* Decide which field to use for uuid on `github_es_out.bulk_upload`
-* Write test to determine no duplicate contributions, and also no missed ones
-* Refactor `metrics_model_combine_indexes_github`
+* Add more options for which date to unify contributions on (created_at, updated_at, or grimoire_creation_date)
 * Unify `uuid` in combined index
 * Differentiate editing a comment vs. posting a comment as a contribution? (Only able to distinguish the last edit made, not all of them)
-* Generate figures
-* Except for the CR, you can add 1 or 2 figures to show the count of the people (best way to display count of people at each month)
 * Option to remove bots
 * Add multithreading option?
+* Fix sorting-hat bug
 
 ## Progress Log
 **Before:** Porting info from repository - so this is under construction. Learn tricky uses of debugger, logging convention for Grimoirelab
