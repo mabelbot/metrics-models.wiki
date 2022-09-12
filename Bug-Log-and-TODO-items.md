@@ -112,3 +112,5 @@ https://github.com/chaoss/augur/pull/940#discussion_r499272241
 **Week 12 Aug 26 - Sep 2:** Write documentation, refactor `aggregate.py` plus adding the following features: support for 2 types of cutoff mode, allow/disallow multiple conversions, separate event types tracked for numerator/denominator, write tests. Add multilevel support (which will allow overlapping graphs), add project tag to output. Familiarize with CHAOSS compass. Work on preparing work for final submission and pre-answering questions https://developers.google.com/open-source/gsoc/help/evaluations#final_1
 
 **Week 13 Aug 2 - Sep 9:** Write documentation (including documentation for `conf.yaml`), refactor and clean methods in conversion_rate.py, continue to add multilevel support, add assignee-assigner support. Add in ability for Conversion Rate to exclude bot users. 
+
+
