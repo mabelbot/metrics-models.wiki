@@ -144,10 +144,23 @@ Notes:
 - We can add some code in a study - set up a new study specifically for the issue OR don’t use studies but put in metric model. The key point to note here is that studies only consider 1 data source
 - Organize it hierarchically divide into submodules
 - Yehui currently use pandas to handle the data - not everything has to be a query 
-- For the issue handling you can add a specific study for issue contributions and put it as a study in the enrich part. This is if it can be reused fro the conversion rate and other metrics too. So after coding you can put the studies in different places and look for common parts you can pull out
+- For the issue handling you can add a specific study for issue contributions and put it as a study in the enrich part. This is if it can be reused for the conversion rate and other metrics too. So after coding you can put the studies in different places and look for common parts you can pull out
 
 Action Items: 
 - Talk with Taiwei about studies 
+
+## 07/22
+Attendees: Yehui, Mabel
+* Discuss sorting hat bug (disparate uuid) and how to fix it temporarily
+* Discuss how to unify identities in the future (example - FreeIPA)
+
+## 07/29
+Attendees: Yehui, Mabel
+* Discuss initial implementation of Conversion Rate (bare bones) and demonstrate preliminary visualization
+
+## 08/05
+Attendees: Yehui, Mabel
+* Discuss Conversion Rate scenario "bugs" (how to deal with reconversions, showing the absolute number of conversions per month, idea of lag time)
 
 ## 8/12
 Attendees: Yehui, Mabel
