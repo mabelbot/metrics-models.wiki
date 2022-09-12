@@ -1,5 +1,4 @@
 ## 06/24
-# Meeting 7PM 06-24-2022
 Attendees: Yehui, Mabel, Taiwei, Venu
 
 Notes:
