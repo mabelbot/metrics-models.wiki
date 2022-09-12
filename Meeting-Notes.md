@@ -1,3 +1,12 @@
+## 07/01
+Attendees: Yehui, Tieway, Mabel
+
+Notes:
+- Brief meeting to discuss the flow of code
+
+Action Items: 
+- Open issues about Grimoirelab packages not found
+
 ## 07/08
 Attendees: Yehui, Tieway, Mabel
 
