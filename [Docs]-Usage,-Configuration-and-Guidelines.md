@@ -29,6 +29,7 @@ The `conf.yaml` file controls all the parameters and pre-processing filters for 
 | `conversion-params`:`denominator_events`| List of string names of events that should be considered as contributions for the lower level for this conversion rate. If you do not want to use an action-based method, leave it as all possible events (can find a list on the Home page of this wiki). | True |
 | `conversion-params`:`numerator_events`| List of string names of events that should be considered as contributions for the higher level for this conversion rate. If you do not want to use an action-based method, leave it as all possible events (can find a list on the Home page of this wiki). | True |
 | `conversion-params`:`allow_multiple_conversions` | Boolean representing if the same person should be allowed to convert multiple times. | True | 
+|`conversion-params`:`append`| Boolean representing if the results should be concatenated to the existing final index or not (aka start over) | True |
 | `github-params`:`github_index` | String name of index containing enriched `github` backend data | True |
 | `github-params`:`githubql_index` | String name of index containing enriched `githubql` backend data | True |
 | `github-params`:`github2_issues_enriched_index` | String name of index containing enriched `github2:issue` backend data | True |
