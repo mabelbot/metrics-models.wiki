@@ -99,6 +99,14 @@ https://github.com/chaoss/augur/pull/940#discussion_r499272241
 ## Progress Log
 **Before:** Porting info from repository - so this is under construction. Learn tricky uses of debugger, logging convention for Grimoirelab
 
+**Week 1 + 2 Jun 13 - Jun 24:** Meetings with mentors to scope project and coordinate with Taiwei's project. Understanding code flow from data collection through enrichment (micro.py and github enricher)
+
+**Week 3 Jun 24 - Jul 1:** Set up the Pycharm sirmordred virtual environment properly for development, traced the enricher code with debugger, correct missing `__init__.py` files (https://github.com/chaoss/grimoirelab-perceval/issues/791)
+
+**Week 4 + 5 Jul 1 - Jul 15:** Completing Custom Enricher Code for Github Issues (as separate file - githubcr.py), Completing Custom Enricher Code for Github Issues (on top of - githubql.py), discussing approach as cloned enricher or as a standalone module.
+
+**Week 6 Jul 15 - Jul 22:** Investigate how SortingHat handles unique identities from different backends data collected at different times and across different runs. Design method to match identities up post-backend enrichment.  
+
 **Week 7 Jul 22 - Jul 29:** Implement sorting hat utils for combination of disparate Sorting Hat users from different perceval backends. 
 
 **Week 8 Jul 29 - Aug 5:** Implement conversion rate calculation with only Github and Githubql data.
