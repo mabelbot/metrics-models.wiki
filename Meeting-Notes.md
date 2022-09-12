@@ -1,6 +1,4 @@
 ## 06/21
-
-# Meeting 7PM 06-21-2022
 Attendees: Sean, Yehui, Tieway, Mabel
 
 - Yehui has begun to review proposals again, as we requested. 
