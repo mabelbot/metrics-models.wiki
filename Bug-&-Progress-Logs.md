@@ -98,6 +98,7 @@ https://github.com/chaoss/augur/pull/940#discussion_r499272241
 
 ## Progress Log
 
+### GSOC
 **Week 1 + 2 Jun 13 - Jun 24:** Meetings with mentors to scope project and coordinate with Taiwei's project. Understanding code flow from data collection through enrichment (micro.py and github enricher)
 
 **Week 3 Jun 24 - Jul 1:** Set up the Pycharm sirmordred virtual environment properly for development, traced the enricher code with debugger, correct missing `__init__.py` files (https://github.com/chaoss/grimoirelab-perceval/issues/791)
@@ -120,4 +121,5 @@ https://github.com/chaoss/augur/pull/940#discussion_r499272241
 
 **Week 13 Aug 2 - Sep 9:** Write documentation (including documentation for `conf.yaml`), refactor and clean methods in conversion_rate.py, continue to add multilevel support, add assignee-assigner support. Add in ability for Conversion Rate to exclude bot users. 
 
+### Post-GSOC
 
