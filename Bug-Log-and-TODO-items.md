@@ -97,7 +97,6 @@ https://github.com/chaoss/augur/pull/940#discussion_r499272241
 * Fix sorting-hat bug
 
 ## Progress Log
-**Before:** Porting info from repository - so this is under construction. Learn tricky uses of debugger, logging convention for Grimoirelab
 
 **Week 1 + 2 Jun 13 - Jun 24:** Meetings with mentors to scope project and coordinate with Taiwei's project. Understanding code flow from data collection through enrichment (micro.py and github enricher)
 
