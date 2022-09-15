@@ -14,3 +14,4 @@
 * Observe if outreach efforts are impacting roles of existing community members
 * Observe if community conflict results in changing roles within an open source community
 * Identify casual, regular, and core contributors
+
