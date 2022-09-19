@@ -3,6 +3,7 @@
 <h2 align=center> Welcome to the Conversion Rate metrics-models wiki! </h2>
 This is the homepage for CHAOSS' new draft metrics model for Conversion Rate. The issue this resolves is [Issue 305](https://github.com/chaoss/community/issues/305). 
 [GSoC Report](https://docs.google.com/document/d/18t7sqZNh1F3U1Y7VsTDWM5tYnbjldfdnfQty_xDDVu8/edit?usp=sharing)
+[test](https://docs.google.com/document/d/18t7sqZNh1F3U1Y7VsTDWM5tYnbjldfdnfQty_xDDVu8/edit?usp=sharing)
 
 Code references implementations in https://github.com/grimoirelab-gitee/metrics_model. 
 
