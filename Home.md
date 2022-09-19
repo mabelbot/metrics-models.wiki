@@ -1,6 +1,7 @@
   <img src="https://user-images.githubusercontent.com/70232089/188285310-96a83c5a-ac75-4aea-a631-4e016e6d770f.png"/>
 </p>
 <h2 align=center> Welcome to the Conversion Rate metrics-models wiki! </h2>
+
 This is the homepage for CHAOSS' new draft metrics model for Conversion Rate. The issue this resolves is Issue 305: https://github.com/chaoss/community/issues/305. 
 GSoC Report: https://docs.google.com/document/d/18t7sqZNh1F3U1Y7VsTDWM5tYnbjldfdnfQty_xDDVu8/
 
