@@ -55,6 +55,7 @@ The keywords project and community can be the same in some cases, but not when t
 <img width="963" alt="Screen Shot 2022-09-07 at 11 10 57 PM" src="https://user-images.githubusercontent.com/70232089/189047454-e27cc32b-9257-4d5d-9a91-17f7bdb83d19.png">
 ## Conversion Rate - Example Calculation Intervals Explained
 <img width="861" alt="Screen Shot 2022-08-26 at 6 11 24 PM" src="https://user-images.githubusercontent.com/70232089/187008479-2e53ae9d-40cf-48b0-b457-e56029154b9d.png">
+
 The month offset between the numerator and denominator is to allow time for "conversions" to happen.
 
 
