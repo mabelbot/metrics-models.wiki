@@ -21,10 +21,6 @@ Objectives (why)
 * Identify casual, regular, and core contributors
 
 
-**Mentors:**
-Thank you to my mentors Yehui Wang, Sean Goggins (and the rest of the CHAOSS team!) who helped me complete this project smoothly and helped me explore new directions. This project and its continuation beyond GSOC 2022 would not have been possible without them. 
-
-
 ## Conversion Rate - Roadmap
 This repository currently contains the code for the conversion rate metric model itself, and a proposed testing framework for metric models. It will be integrated into the Chaoss Compass after work on the Chaoss Compass foundations is completed. It currently is available as an optional, standalone plugin to the GrimoireLab stack. It also should be cross-checked with its parallel implementation by @Tieway59 prior to integrating it.
 
@@ -82,9 +78,6 @@ The keywords project and community can be the same in some cases, but not when t
 
 The month offset between the numerator and denominator is to allow time for "conversions" to happen.
 
-
-## Conversion Rate - Challenges and Learnings
-The Conversion Rate was a very unstructured project; its free form nature was unlike any other project I had embarked on before. Going off of very little structure and having to weigh pros and cons of approaches that had nothing comparable in the codebase already was probably the most challenging part. The project was far more independent than comparable projects from educational contexts with meetings with mentors only occurring once a week. One last challenge would be understanding the Grimoirelab stack in entirety which took a bit more time than I anticipated (understanding the intricacies of code that isn't commented). The initial GSOC contributor summit was probably the most helpful collection of information and it is from there that I learned the rest of the skills needed to complete a GSOC project. I gained invaluable experience working on developing flexible code that others will use in the future and which also plugs into different components of its stack. 
 
 ## Functionality Developed as a part of GSoC
 Over the course of Summer 2022, I was able to develop a metric model workflow that will take as input Grimoire ELK enriched data for Github, GithubQL, and Github2 enrichers, perform a combine phase (secondary enrichment) and finally, will compute a conversion rate time series which is unique to the specific configuration settings set by the user (in `conf.yaml`) - this last "enrichment" will result in data in Elasticsearch or Opensearch database for visualization. The project was divided into 4 phases - understanding enrichers/GrimoireLab codebase, writing code for the secondary enrichment, writing code for calculating conversion rate, and then incorporating more features as described in the `conf.yaml`. Developing the algorithm that calculates the conversion rate time series (over a running interval) was more complex and had more caveats than expected in the proposal so it took several weeks to nail down a flexible implementation that would fit all edge cases and a wide variety of use cases. Pilot studies and testing were run on the repo-level with GrimoireLab and Augur repositories.
